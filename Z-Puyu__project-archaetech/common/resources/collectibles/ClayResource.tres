@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ResourceData" load_steps=2 format=3 uid="uid://djfp1kq53ckcc"]
+
+[ext_resource type="Script" path="res://common/resources/ResourceData.cs" id="1_7i436"]
+
+[resource]
+script = ExtResource("1_7i436")
+name = "Clay"
+desc = ""
+type = 0

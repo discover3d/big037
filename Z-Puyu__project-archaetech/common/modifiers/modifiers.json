@@ -1,0 +1,11 @@
+[
+    {
+        "Scope": 2,
+        "Id": "test_modifier",
+        "Name": "Test Modifier",
+        "CustomTooltip": "This is a test modifier",
+        "Effects": {
+            "UnitSpeed": 100
+        }
+    }
+]

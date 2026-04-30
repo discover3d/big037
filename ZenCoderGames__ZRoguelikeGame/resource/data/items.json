@@ -1,0 +1,137 @@
+{
+	"items": [
+		{
+			"id": "ITEM_BASIC_SWORD",
+			"name": "Basic Sword",
+			"description": "(+1 Damage)",
+			"fullDescription": "A simple rundown sword that is usually weilded by the untrained.\nIncreases the player's Strength by 1",
+			"path": "entity/items/gear/Gear_Tier1.tscn",
+			"type": "WEAPON",
+			"soulCost": 1,
+			"tier": 0,
+			"maxCount": 1,
+			"stats": [
+				{
+					"type": "DAMAGE",
+					"value": 1
+				}
+			]
+		},
+		{
+			"id": "ITEM_HEAVY_SWORD",
+			"name": "Heavy Sword",
+			"description": "A heavier more powerful sword\n(+2 damage)",
+			"fullDescription": "A larger heftier sword that packs a powerful punch.\nIncreases player's damage by +2",
+			"path": "entity/items/gear/Gear_Tier2.tscn",
+			"type": "WEAPON",
+			"soulCost": 2,
+			"tier": 1,
+			"maxCount": 1,
+			"stats": [
+				{
+					"type": "DAMAGE",
+					"value": 2
+				}
+			]
+		},
+		{
+			"id": "ITEM_BLOOD_SWORD",
+			"name": "Blood Sword",
+			"description": "Lifesteal +1 on hit",
+			"fullDescription": "A red glowing sword that was left by a dead vampire knight",
+			"path": "entity/items/gear/Gear_Tier2.tscn",
+			"type": "WEAPON",
+			"soulCost": 2,
+			"tier": 1,
+			"maxCount": 1,
+			"passiveId": "PASSIVE_LIFESTEAL_ON_HIT"
+		},
+		{
+			"id": "ITEM_WOODEN_PLATE",
+			"name": "Wooden Plate",
+			"description": "A light armored piece\n(+2 health)",
+			"fullDescription": "A light armored piece that protects the player.\nIncreases player's health by +2",
+			"path": "entity/items/gear/Gear_Tier1.tscn",
+			"type": "ARMOR",
+			"soulCost": 1,
+			"tier": 1,
+			"maxCount": 1,
+			"stats": [
+				{
+					"type": "HEALTH",
+					"value": 2
+				}
+			]
+		},
+		{
+			"id": "ITEM_SILVER_PLATE",
+			"name": "Silver Plate",
+			"description": "A heavy armored piece\n(+4 health)",
+			"fullDescription": "A heavy armored piece that protects the player.\nIncreases player's health by +4",
+			"path": "entity/items/gear/Gear_Tier2.tscn",
+			"type": "ARMOR",
+			"soulCost": 2,
+			"tier": 2,
+			"maxCount": 1,
+			"stats": [
+				{
+					"type": "HEALTH",
+					"value": 4
+				}
+			]
+		},
+		{
+			"id": "ITEM_THORNMAIL",
+			"name": "Thornmail",
+			"description": "Returns +2 damage to anyone who hits the player",
+			"fullDescription": "A thorny chest plate that returns damage back to the attacker",
+			"path": "entity/items/gear/Gear_Tier2.tscn",
+			"type": "ARMOR",
+			"soulCost": 2,
+			"tier": 2,
+			"maxCount": 1,
+			"passiveId": "PASSIVE_PROTECTION_THORNS"
+		},
+		{
+			"id": "ITEM_HEARTSTEEL",
+			"name": "Heartsteel",
+			"description": "Heal 1 health back on taking damage",
+			"fullDescription": "Heal 1 health back on taking damage",
+			"path": "entity/items/gear/Gear_Tier2.tscn",
+			"type": "ARMOR",
+			"soulCost": 2,
+			"tier": 2,
+			"maxCount": 1,
+			"passiveId": "PASSIVE_HEAL_ON_HIT"
+		},
+		{
+			"id": "ITEM_MAGE_ROBE",
+			"name": "Mage Robe",
+			"description": "+2 Mana",
+			"fullDescription": "+2 Mana",
+			"path": "entity/items/gear/Gear_Tier2.tscn",
+			"type": "ARMOR",
+			"soulCost": 2,
+			"tier": 2,
+			"maxCount": 1,
+			"stats": [
+				{
+					"type": "ENERGY",
+					"value": 2
+				}
+			]
+		},
+		{
+			"id": "ITEM_BATTLEMAGE_ROBE",
+			"name": "Battle Mage Robe",
+			"description": "Restore 1 mana back on taking damage",
+			"fullDescription": "Restore 1 mana back on taking damage",
+			"path": "entity/items/gear/Gear_Tier2.tscn",
+			"type": "ARMOR",
+			"soulCost": 2,
+			"tier": 2,
+			"maxCount": 1,
+			"passiveId": "PASSIVE_MANA_ON_HIT"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+[gd_scene load_steps=8 format=3 uid="uid://be6dib7yby1eg"]
+
+[ext_resource type="Script" path="res://common/units/Scout.cs" id="1_v00ik"]
+[ext_resource type="Resource" uid="uid://b0fs7hjq7eekl" path="res://common/units/Scout.tres" id="2_87kdc"]
+[ext_resource type="Script" path="res://common/util/SelectableArea.cs" id="2_v1t87"]
+[ext_resource type="Texture2D" uid="uid://dkopm1c1k1x4h" path="res://assets/units/scout.png" id="4_0sn84"]
+[ext_resource type="Texture2D" uid="uid://bl4vbjjixu1if" path="res://gfx/interface/overlays/selection-rect.png" id="4_jv5bo"]
+[ext_resource type="Script" path="res://common/modifiers/ModifierManager.cs" id="6_p12a8"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6e5yt"]
+radius = 6.08276
+
+[node name="Scout" type="Node2D"]
+show_behind_parent = true
+z_index = 1
+script = ExtResource("1_v00ik")
+Data = ExtResource("2_87kdc")
+
+[node name="SelectableArea" type="Area2D" parent="."]
+script = ExtResource("2_v1t87")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SelectableArea"]
+shape = SubResource("CircleShape2D_6e5yt")
+
+[node name="Model" type="Sprite2D" parent="."]
+scale = Vector2(0.02, 0.02)
+texture = ExtResource("4_0sn84")
+
+[node name="Selection" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(-9.53674e-07, 9.53674e-07)
+scale = Vector2(0.333333, 0.333333)
+texture = ExtResource("4_jv5bo")
+
+[node name="ModifierManager" type="Node" parent="."]
+script = ExtResource("6_p12a8")

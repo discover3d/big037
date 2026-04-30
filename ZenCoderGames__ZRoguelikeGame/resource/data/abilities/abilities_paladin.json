@@ -1,0 +1,76 @@
+{
+	"abilities": [
+		{
+			"id": "ABILITY_PROTECTION_THORNS",
+			"characterId": "PALADIN",
+			"name": "Protective Thorns",
+			"description": "Damage any enemies that hit you while [Protected] by 2",
+			"timeline": [
+				{
+					"type": "MODIFY_STATUS_EFFECT",
+					"params": {
+						"statusEffectId": "STATUS_EFFECT_PROTECTION",
+						"startTimeline": [
+							{
+								"type": "ADD_PASSIVE",
+								"params": {
+									"passiveId": "PASSIVE_PROTECTION_THORNS"
+								}
+							}
+						],
+						"endTimeline": [
+							{
+								"type": "REMOVE_PASSIVE",
+								"params": {
+									"passiveId": "PASSIVE_PROTECTION_THORNS"
+								}
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"id": "ABILITY_PROTECTION_LONGER",
+			"characterId": "PALADIN",
+			"name": "Protection++",
+			"description": "Allows [Protection] to last for 1 Additional Turn",
+			"timeline": [
+				{
+					"type": "MODIFY_STATUS_EFFECT",
+					"params": {
+						"statusEffectId": "STATUS_EFFECT_PROTECTION",
+						"instanceCountModifier": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "ABILITY_PROTECTION_HEAL",
+			"characterId": "PALADIN",
+			"name": "Protective Heal",
+			"description": "Gaining [Protection] heals you for 2",
+			"timeline": [
+				{
+					"type": "MODIFY_STATUS_EFFECT",
+					"params": {
+						"statusEffectId": "STATUS_EFFECT_PROTECTION",
+						"startTimeline": [
+							{
+								"type": "ADD_STAT_MODIFIER",
+								"params": {
+									"statModifiers": [
+										{
+											"type": "HEALTH",
+											"value": 2
+										}
+									]
+								}
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}

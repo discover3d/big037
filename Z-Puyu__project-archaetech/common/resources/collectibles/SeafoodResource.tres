@@ -1,0 +1,9 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://otg0hkf6gu3m"]
+
+[ext_resource type="Script" path="res://common/resources/ResourceData.cs" id="1_6wrfp"]
+
+[resource]
+script = ExtResource("1_6wrfp")
+name = "Seafood"
+desc = ""
+type = 0

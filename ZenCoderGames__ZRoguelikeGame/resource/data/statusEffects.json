@@ -1,0 +1,375 @@
+{
+	"statusEffects": [
+		{
+			"id": "STATUS_EFFECT_STUN",
+			"name": "Stun",
+			"description": "Stuns for 1 turn",
+			"instanceCount": 1,
+			"endConditions": [
+				"ON_END_TURN"
+			],
+			"startTimeline": [ 
+				{
+					"type": "SET_STATUS",
+					"params": {
+						"stunned": 1
+					}
+				},
+				{
+					"type": "#SPAWN_EFFECT",
+					"params": {
+						"effectId": "StunEffect",
+						"effectPath": "entity/effects/Effect_StatusEffect_Stun.tscn",
+						"parent": true
+					}
+				}
+			],
+			"endTimeline": [ 
+				{
+					"type": "SET_STATUS",
+					"params": {
+						"stunned": -1
+					}
+				},
+				{
+					"type": "#DESTROY_EFFECT",
+					"params": {
+						"effectId": "StunEffect"
+					}
+				}
+			]
+		},
+		{
+			"comment": "This has to be different from the player due to how end conditions work and turn order",
+			"id": "STATUS_EFFECT_STUN_FROM_ENEMY",
+			"name": "Stun",
+			"description": "Stuns for 1 turn",
+			"instanceCount": 2,
+			"endConditions": [
+				"ON_START_TURN"
+			],
+			"startTimeline": [ 
+				{
+					"type": "SET_STATUS",
+					"params": {
+						"stunned": 1
+					}
+				},
+				{
+					"type": "#SPAWN_EFFECT",
+					"params": {
+						"effectId": "StunEffect",
+						"effectPath": "entity/effects/Effect_StatusEffect_Stun.tscn",
+						"parent": true
+					}
+				}
+			],
+			"endTimeline": [ 
+				{
+					"type": "SET_STATUS",
+					"params": {
+						"stunned": -1
+					}
+				},
+				{
+					"type": "#DESTROY_EFFECT",
+					"params": {
+						"effectId": "StunEffect"
+					}
+				}
+			]
+		},
+		{
+			"id": "STATUS_EFFECT_CRITICAL",
+			"name": "Critical",
+			"description": "Next hit is critical",
+			"instanceCount": 1,
+			"endConditions": [
+				"ON_POST_ATTACK"
+			],
+			"startTimeline": [ 
+				{
+					"type": "SET_STATUS",
+					"params": {
+						"critical": 1
+					}
+				}
+			],
+			"endTimeline": [ 
+				{
+					"type": "SET_STATUS",
+					"params": {
+						"critical": -1
+					}
+				}
+			]
+		},
+		{
+			"id": "STATUS_EFFECT_EVASIVE",
+			"name": "Evasive",
+			"description": "Evade the next hit",
+			"instanceCount": 1,
+			"endConditions": [
+				"ON_EVADED_HIT"
+			],
+			"startTimeline": [ 
+				{
+					"type": "SET_STATUS",
+					"params": {
+						"evasive": 1
+					}
+				}
+			],
+			"endTimeline": [ 
+				{
+					"type": "SET_STATUS",
+					"params": {
+						"evasive": -1
+					}
+				}
+			]
+		},
+		{
+			"id": "STATUS_EFFECT_BARRIER",
+			"name": "Barrier",
+			"description": "Blocks 1 Instance Of Damage",
+			"instanceCount": 1,
+			"endConditions": [
+				"ON_BLOCKED_HIT"
+			],
+			"startTimeline": [ 
+				{
+					"type": "SET_STATUS",
+					"params": {
+						"invulnerable": 1
+					}
+				},
+				{
+					"type": "SPAWN_EFFECT",
+					"params": {
+						"effectId": "BarrierEffect",
+						"effectPath": "entity/effects/Effect_StatusEffect_Protection.tscn",
+						"parent": true
+					}
+				},
+				{
+					"type": "PLAY_AUDIO",
+					"params": {
+						"audioId": "STATUS_EFFECT_BARRIER"
+					}
+				}
+			],
+			"endTimeline": [ 
+				{
+					"type": "SET_STATUS",
+					"params": {
+						"invulnerable": -1
+					}
+				},
+				{
+					"type": "DESTROY_EFFECT",
+					"params": {
+						"effectId": "BarrierEffect"
+					}
+				}
+			]
+		},
+		{
+			"id": "STATUS_EFFECT_PROTECTION",
+			"name": "Protection",
+			"description": "Blocks All Instance Of Damage For 1 Turn",
+			"instanceCount": 1,
+			"endConditions": [
+				"ON_START_TURN"
+			],
+			"startTimeline": [ 
+				{
+					"type": "SET_STATUS",
+					"params": {
+						"invulnerable": 1
+					}
+				},
+				{
+					"type": "SPAWN_EFFECT",
+					"params": {
+						"effectId": "ProtectionEffect",
+						"effectPath": "entity/effects/Effect_StatusEffect_Protection.tscn",
+						"parent": true
+					}
+				},
+				{
+					"type": "PLAY_AUDIO",
+					"params": {
+						"audioId": "STATUS_EFFECT_BARRIER"
+					}
+				}
+			],
+			"endTimeline": [ 
+				{
+					"type": "SET_STATUS",
+					"params": {
+						"invulnerable": -1
+					}
+				},
+				{
+					"type": "DESTROY_EFFECT",
+					"params": {
+						"effectId": "ProtectionEffect"
+					}
+				}
+			]
+		},
+		{
+			"id": "STATUS_EFFECT_STEALTH",
+			"name": "Stealth",
+			"description": "Makes the player undetected for 3 turns. Next hit out of stealth does bonus damage.",
+			"instanceCount": 3,
+			"endConditions": [
+				"ON_END_TURN"
+			],
+			"forceEndConditions": [
+				"ON_POST_ATTACK"
+			],
+			"startTimeline": [ 
+				{
+					"type": "SET_STATUS",
+					"params": {
+						"invisible": 1
+					}
+				},
+				{
+					"type": "MODIFY_VISUAL",
+					"params": {
+						"tintColor": "#5a3d4a4c"
+					}
+				}
+			],
+			"endTimeline": [ 
+				{
+					"type": "SET_STATUS",
+					"params": {
+						"invisible": -1
+					}
+				},
+				{
+					"type": "MODIFY_VISUAL",
+					"params": {
+						"resetToOriginalTint": true
+					}
+				}
+			]
+		},
+		{
+			"id": "STATUS_EFFECT_STEALTH_GHOST",
+			"name": "Stealth",
+			"description": "Makes the character undetected.",
+			"instanceCount": 1,
+			"endConditions": [
+				"ON_NEAR_ENEMY"
+			],
+			"startTimeline": [ 
+				{
+					"type": "SET_STATUS",
+					"params": {
+						"invisible": 1
+					}
+				},
+				{
+					"type": "MODIFY_VISUAL",
+					"params": {
+						"tintColor": "#5a3d4a00"
+					}
+				},
+				{
+					"type": "HIDE_CHARACTER_UI",
+					"params": {
+						"hide": true
+					}
+				},
+				{
+					"type": "SHOW_CHARACTER_UI_TEXT",
+					"params": {
+						"text": "Stealth"
+					}
+				}
+			],
+			"endTimeline": [ 
+				{
+					"type": "SET_STATUS",
+					"params": {
+						"invisible": -1
+					}
+				},
+				{
+					"type": "MODIFY_VISUAL",
+					"params": {
+						"resetToOriginalTint": true
+					}
+				},
+				{
+					"type": "HIDE_CHARACTER_UI",
+					"params": {
+						"hide": false
+					}
+				}
+			]
+		},
+		{
+			"id": "STATUS_EFFECT_BERSERKER_RAGE",
+			"name": "Berserker Rage",
+			"description": "+2 Damage whenever you stun an enemy for the next turn",
+			"instanceCount": 2,
+			"endConditions": [
+				"ON_END_TURN"
+			],
+			"endTimeline": [
+				{
+					"type": "ADD_STAT_MODIFIER",
+					"params": {
+						"statModifiers": [
+							{
+								"type": "DAMAGE",
+								"absoluteValue": -2
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"id": "STATUS_EFFECT_SMALL_ATTACK_BOOST",
+			"name": "Small Attack Boost",
+			"description": "+2 Damage for 1 turn",
+			"instanceCount": 1,
+			"endConditions": [
+				"ON_POST_ATTACK"
+			],
+			"startTimeline": [
+				{
+					"type": "ADD_STAT_MODIFIER",
+					"params": {
+						"statModifiers": [
+							{
+								"type": "DAMAGE",
+								"absoluteValue": 2
+							}
+						]
+					}
+				}
+			],
+			"endTimeline": [
+				{
+					"type": "ADD_STAT_MODIFIER",
+					"params": {
+						"statModifiers": [
+							{
+								"type": "DAMAGE",
+								"absoluteValue": -2
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}

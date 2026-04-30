@@ -1,0 +1,67 @@
+{
+	"items": [
+		{
+			"id": "RUNE_ASSASSIN",
+			"name": "Curse of the Assassin",
+			"description": "+6 Attack\n-6 Health",
+			"fullDescription": "+6 Attack\n-6 Health",
+			"path": "entity/items/gear/Gear_Tier2.tscn",
+			"type": "RUNE",
+			"soulCost": 4,
+			"tier": 2,
+			"maxCount": 1,
+			"stats": [
+				{
+					"type": "DAMAGE",
+					"value": 6
+				},
+				{
+					"type": "HEALTH",
+					"value": -6
+				}
+			]
+		},
+		{
+			"id": "RUNE_GIANT",
+			"name": "Curse of the Giant",
+			"description": "+10 Health\n-4 Attack",
+			"fullDescription": "+10 Health\n-4 Attack",
+			"path": "entity/items/gear/Gear_Tier2.tscn",
+			"type": "RUNE",
+			"soulCost": 4,
+			"tier": 2,
+			"maxCount": 1,
+			"stats": [
+				{
+					"type": "DAMAGE",
+					"value": -4
+				},
+				{
+					"type": "HEALTH",
+					"value": 10
+				}
+			]
+		},
+		{
+			"id": "RUNE_MAGE",
+			"name": "Curse of the Mage",
+			"description": "+4 Max Mana\n-2 Attack",
+			"fullDescription": "+4 Max Mana\n-2 Attack",
+			"path": "entity/items/gear/Gear_Tier2.tscn",
+			"type": "RUNE",
+			"soulCost": 4,
+			"tier": 2,
+			"maxCount": 1,
+			"stats": [
+				{
+					"type": "ENERGY",
+					"value": 4
+				},
+				{
+					"type": "DAMAGE",
+					"value": -2
+				}
+			]
+		}
+	]
+}

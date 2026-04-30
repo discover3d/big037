@@ -1,0 +1,201 @@
+[gd_scene load_steps=12 format=3 uid="uid://crj0ssxgfxnb0"]
+
+[ext_resource type="Texture2D" uid="uid://t7r2of3jxi5s" path="res://gfx/interface/overlays/panel_02.png" id="1_fhhhv"]
+[ext_resource type="Script" path="res://interface/core/MissionView.cs" id="2_bmcjq"]
+[ext_resource type="Texture2D" uid="uid://dvessi61svmub" path="res://gfx/interface/icons/ui/arrow.png" id="2_qidc4"]
+[ext_resource type="Texture2D" uid="uid://b522dn7f07u30" path="res://gfx/interface/icons/ui/cross.png" id="3_nid4r"]
+[ext_resource type="Texture2D" uid="uid://dtix2w6iox17q" path="res://gfx/interface/icons/ui/frame_empty.png" id="4_w1e7x"]
+[ext_resource type="Texture2D" uid="uid://ckckydacqud11" path="res://gfx/interface/icons/ui/magnifying_glass.png" id="5_0wkgp"]
+[ext_resource type="Texture2D" uid="uid://c5b5pwoq3f52x" path="res://gfx/interface/icons/ui/dice.png" id="6_tehul"]
+[ext_resource type="Texture2D" uid="uid://7ldufoji6n0p" path="res://gfx/interface/icons/ui/jigsaw.png" id="7_xx2a4"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_efjrw"]
+texture = ExtResource("1_fhhhv")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mfr4v"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_a5vu0"]
+texture = ExtResource("4_w1e7x")
+
+[node name="MissionView" type="Panel"]
+z_index = 10
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -375.0
+offset_top = -225.0
+offset_right = 375.0
+offset_bottom = 225.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_efjrw")
+script = ExtResource("2_bmcjq")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = 27.0
+offset_right = -9.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 42
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 25
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 50
+
+[node name="Upper" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="GoToButton" type="TextureButton" parent="MarginContainer/VBoxContainer/Upper"]
+layout_mode = 2
+texture_normal = ExtResource("2_qidc4")
+stretch_mode = 3
+
+[node name="Title" type="Label" parent="MarginContainer/VBoxContainer/Upper"]
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Chartering Mission At Xxxxxxx"
+
+[node name="ExitButton" type="TextureButton" parent="MarginContainer/VBoxContainer/Upper"]
+layout_mode = 2
+texture_normal = ExtResource("3_nid4r")
+stretch_mode = 3
+
+[node name="Lower" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer/Lower"]
+layout_mode = 2
+size_flags_horizontal = 3
+horizontal_scroll_mode = 0
+
+[node name="MissionLog" type="Label" parent="MarginContainer/VBoxContainer/Lower/ScrollContainer"]
+custom_minimum_size = Vector2(200, 183)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "This is some placeholder texts. This is some placeholder texts. This is some placeholder texts. This is some placeholder texts."
+autowrap_mode = 3
+clip_text = true
+
+[node name="MissionInfo" type="Panel" parent="MarginContainer/VBoxContainer/Lower"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxEmpty_mfr4v")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/Lower/MissionInfo"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = -20
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = -25
+
+[node name="Clue" type="PanelContainer" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_a5vu0")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer/HBoxContainer/VBoxContainer/Clue"]
+layout_mode = 2
+theme_override_constants/margin_left = 35
+theme_override_constants/margin_top = 35
+theme_override_constants/margin_right = 35
+theme_override_constants/margin_bottom = 35
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer/HBoxContainer/VBoxContainer/Clue/MarginContainer"]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer/HBoxContainer/VBoxContainer/Clue/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("5_0wkgp")
+expand_mode = 4
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer/HBoxContainer/VBoxContainer/Clue/MarginContainer/HBoxContainer"]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "ssss"
+clip_text = true
+
+[node name="Luck" type="PanelContainer" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_a5vu0")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer/HBoxContainer/VBoxContainer/Luck"]
+layout_mode = 2
+theme_override_constants/margin_left = 35
+theme_override_constants/margin_top = 35
+theme_override_constants/margin_right = 35
+theme_override_constants/margin_bottom = 35
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer/HBoxContainer/VBoxContainer/Luck/MarginContainer"]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer/HBoxContainer/VBoxContainer/Luck/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("6_tehul")
+expand_mode = 4
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer/HBoxContainer/VBoxContainer/Luck/MarginContainer/HBoxContainer"]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "ssss"
+clip_text = true
+
+[node name="Difficulty" type="PanelContainer" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxTexture_a5vu0")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer/HBoxContainer/Difficulty"]
+layout_mode = 2
+theme_override_constants/margin_left = 35
+theme_override_constants/margin_top = 35
+theme_override_constants/margin_right = 35
+theme_override_constants/margin_bottom = 35
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer/HBoxContainer/Difficulty/MarginContainer"]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer/HBoxContainer/Difficulty/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("7_xx2a4")
+expand_mode = 4
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer/HBoxContainer/Difficulty/MarginContainer/HBoxContainer"]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "ssss"
+clip_text = true
+
+[node name="Timeline" type="Label" parent="MarginContainer/VBoxContainer/Lower/MissionInfo/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+text = "Next progress in X days."

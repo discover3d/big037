@@ -1,0 +1,17 @@
+[
+    {
+        "Id": "test_trait",
+        "Name": "Test Trait",
+        "Desc": "This is a test trait",
+        "Effects": {
+            "UnitSpeed": 100
+        },
+        "TerrainFactors": {
+            "plains": 100,
+            "forest": 100,
+            "hills": 100,
+            "mountains": 100,
+            "desert": 100
+        }
+    }
+]

@@ -1,0 +1,140 @@
+[gd_scene load_steps=46 format=3 uid="uid://bk381kdecixgc"]
+
+[ext_resource type="Script" uid="uid://b6b7nvocyq31f" path="res://Scripts/Core/Arena.gd" id="1_dvot3"]
+[ext_resource type="Texture2D" uid="uid://cy4xfx762bxgb" path="res://Assets/Sprites/BG.png" id="2_q377n"]
+[ext_resource type="Texture2D" uid="uid://ov4fmsbglo55" path="res://Assets/Sprites/Map.png" id="3_4xlcj"]
+[ext_resource type="Script" uid="uid://b5e0rldhvjdr3" path="res://Scripts/Core/Camera.gd" id="5_a7u2w"]
+[ext_resource type="Script" uid="uid://bougit5dqlg2t" path="res://Scripts/Waves/Spawner.gd" id="6_ctavx"]
+[ext_resource type="Script" uid="uid://dq7rnby5u5823" path="res://Scripts/Waves/WaveData.gd" id="7_ynyjf"]
+[ext_resource type="Resource" uid="uid://b4rh1clk16if4" path="res://Data/Waves/Wave1-5.tres" id="8_22bra"]
+[ext_resource type="Resource" uid="uid://dtcm5owbhdsvb" path="res://Data/Waves/Wave5-15.tres" id="8_qae75"]
+[ext_resource type="Resource" uid="uid://hwydfiefijf3" path="res://Data/Waves/Wave15-35.tres" id="9_catn3"]
+[ext_resource type="PackedScene" uid="uid://ld7p2otbdcgi" path="res://Scenes/UI/Coins/CoinsBag.tscn" id="9_q377n"]
+[ext_resource type="FontFile" uid="uid://c4t5k5hnacwr1" path="res://Assets/Font/Michroma-Regular.ttf" id="9_qae75"]
+[ext_resource type="PackedScene" uid="uid://dgugckvx4ls3s" path="res://Scenes/UI/Upgrade/UpgradePanel.tscn" id="10_catn3"]
+[ext_resource type="Resource" uid="uid://cdq3dm610r7ku" path="res://Data/Waves/Wave35-65.tres" id="10_jntb4"]
+[ext_resource type="PackedScene" uid="uid://rpbk8vix4rfl" path="res://Scenes/UI/Shop/ShopPanel.tscn" id="11_jntb4"]
+[ext_resource type="Resource" uid="uid://lk0aruxq10l6" path="res://Data/Waves/Wave65-85.tres" id="11_pshlx"]
+[ext_resource type="Resource" uid="uid://bug8apa46ww63" path="res://Data/Waves/Wave85-100.tres" id="12_2qk2d"]
+[ext_resource type="Script" uid="uid://coifcearf14vr" path="res://Scripts/Weapon/ItemsBase.gd" id="12_pshlx"]
+[ext_resource type="Resource" uid="uid://dod3vhu0qbet7" path="res://Data/Items/Melee/Axe/ItemAxeOne.tres" id="13_2qk2d"]
+[ext_resource type="Resource" uid="uid://cocf47fae8ceh" path="res://Data/Items/Melee/Axe/ItemAxeTwo.tres" id="14_gtu7a"]
+[ext_resource type="Resource" uid="uid://iwpmdpnapnq4" path="res://Data/Items/Melee/Axe/ItemAxeThree.tres" id="15_bwbmi"]
+[ext_resource type="Resource" uid="uid://b0m1dmt0eqa40" path="res://Data/Items/Melee/Axe/ItemAxeFour.tres" id="16_83fue"]
+[ext_resource type="Resource" uid="uid://bkd7c42o3xi0w" path="res://Data/Items/Melee/ChainSaw/ItemChainSawOne.tres" id="17_2jxwo"]
+[ext_resource type="Resource" uid="uid://cnrhn5tvjkmtx" path="res://Data/Items/Melee/ChainSaw/ItemChainSawTwo.tres" id="18_5vdj6"]
+[ext_resource type="Resource" uid="uid://defccih2md5m1" path="res://Data/Items/Melee/ChainSaw/ItemChainSawThree.tres" id="19_rg2dx"]
+[ext_resource type="Resource" uid="uid://btfgx46ft00c3" path="res://Data/Items/Melee/ChainSaw/ItemChainSawFour.tres" id="20_qkk1o"]
+[ext_resource type="Resource" uid="uid://ddo2g6py0p80r" path="res://Data/Items/Melee/Mace/ItemMaceOne.tres" id="21_2ujhj"]
+[ext_resource type="Resource" uid="uid://cbtal46lv4py8" path="res://Data/Items/Melee/Mace/ItemMaceTwo.tres" id="22_7xvlr"]
+[ext_resource type="Resource" uid="uid://bt0n6w4e4mre5" path="res://Data/Items/Melee/Mace/ItemMaceThree.tres" id="23_1qdwc"]
+[ext_resource type="Resource" uid="uid://c4xfla7xuxrir" path="res://Data/Items/Melee/Mace/ItemMaceFour.tres" id="24_kvnk4"]
+[ext_resource type="Resource" uid="uid://c42a48l7lbaoq" path="res://Data/Items/Melee/Punch/ItemPunchOne.tres" id="25_ujpkq"]
+[ext_resource type="Resource" uid="uid://d0evujviltsu6" path="res://Data/Items/Melee/Punch/ItemPunchTwo.tres" id="26_i2p7v"]
+[ext_resource type="Resource" uid="uid://cqjk63bixu324" path="res://Data/Items/Melee/Punch/ItemPunchThree.tres" id="27_l33sn"]
+[ext_resource type="Resource" uid="uid://b0br8ngvo8mn8" path="res://Data/Items/Melee/Punch/ItemPunchFour.tres" id="28_kmshr"]
+[ext_resource type="Resource" uid="uid://60hvk1k0bqa5" path="res://Data/Items/Melee/Sword/ItemSwordOne.tres" id="29_pylxc"]
+[ext_resource type="Resource" uid="uid://h4qs14teqbck" path="res://Data/Items/Melee/Sword/ItemSwordTwo.tres" id="30_6tsjb"]
+[ext_resource type="Resource" uid="uid://cxeif6pwomkvc" path="res://Data/Items/Melee/Sword/ItemSwordThree.tres" id="31_50kjd"]
+[ext_resource type="Resource" uid="uid://duxnyljw4vyjj" path="res://Data/Items/Melee/Sword/ItemSwordFour.tres" id="32_sqafk"]
+[ext_resource type="Resource" uid="uid://y0733w5uvalk" path="res://Data/Items/Melee/Wand/ItemWandOne.tres" id="33_cb2co"]
+[ext_resource type="Resource" uid="uid://bncxlaliskkov" path="res://Data/Items/Melee/Wand/ItemWandTwo.tres" id="34_8mmxo"]
+[ext_resource type="Resource" uid="uid://ce2w2fhvbum80" path="res://Data/Items/Melee/Wand/ItemWandThree.tres" id="35_1gyjq"]
+[ext_resource type="Resource" uid="uid://jlcs7ymtsxjq" path="res://Data/Items/Range/Pistol/ItemPistolOne.tres" id="36_j2pqy"]
+[ext_resource type="PackedScene" uid="uid://dmdysybjf81e" path="res://Scenes/UI/Selection/SelectionPanel.tscn" id="38_4xlcj"]
+[ext_resource type="AudioStream" uid="uid://prc8bub0x4s1" path="res://Assets/Audio/Bg Music.mp3" id="38_pdycw"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_2tw1v"]
+font = ExtResource("9_qae75")
+font_size = 50
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_bugre"]
+line_spacing = 0.0
+font = ExtResource("9_qae75")
+font_size = 50
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+
+[node name="Arena" type="Node2D"]
+script = ExtResource("1_dvot3")
+
+[node name="BlackBackGround" type="Sprite2D" parent="."]
+scale = Vector2(2, 2)
+texture = ExtResource("2_q377n")
+
+[node name="GrassBackGround" type="Sprite2D" parent="."]
+scale = Vector2(2, 2)
+texture = ExtResource("3_4xlcj")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+script = ExtResource("5_a7u2w")
+
+[node name="Spawner" type="Node2D" parent="."]
+script = ExtResource("6_ctavx")
+waves_data = Array[ExtResource("7_ynyjf")]([ExtResource("8_22bra"), ExtResource("8_qae75"), ExtResource("9_catn3"), ExtResource("10_jntb4"), ExtResource("11_pshlx"), ExtResource("12_2qk2d")])
+
+[node name="SpawnTimer" type="Timer" parent="Spawner"]
+one_shot = true
+
+[node name="WaveTimer" type="Timer" parent="Spawner"]
+one_shot = true
+
+[node name="GameUI" type="CanvasLayer" parent="."]
+
+[node name="CoinsBag" parent="GameUI" instance=ExtResource("9_q377n")]
+unique_name_in_owner = true
+offset_right = 396.0
+
+[node name="WaveIndexLabel" type="Label" parent="GameUI"]
+unique_name_in_owner = true
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -210.0
+offset_top = 20.0
+offset_right = 208.0
+offset_bottom = 111.0
+grow_horizontal = 2
+text = "Wave 1"
+label_settings = SubResource("LabelSettings_2tw1v")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WaveTimeLabel" type="Label" parent="GameUI"]
+unique_name_in_owner = true
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -144.5
+offset_top = 100.0
+offset_right = 144.5
+offset_bottom = 188.0
+grow_horizontal = 2
+text = "10"
+label_settings = SubResource("LabelSettings_bugre")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="UpgradePanel" parent="GameUI" instance=ExtResource("10_catn3")]
+unique_name_in_owner = true
+visible = false
+
+[node name="ShopPanel" parent="GameUI" instance=ExtResource("11_jntb4")]
+unique_name_in_owner = true
+visible = false
+shop_items = Array[ExtResource("12_pshlx")]([ExtResource("13_2qk2d"), ExtResource("14_gtu7a"), ExtResource("15_bwbmi"), ExtResource("16_83fue"), ExtResource("17_2jxwo"), ExtResource("18_5vdj6"), ExtResource("19_rg2dx"), ExtResource("20_qkk1o"), ExtResource("21_2ujhj"), ExtResource("22_7xvlr"), ExtResource("23_1qdwc"), ExtResource("24_kvnk4"), ExtResource("25_ujpkq"), ExtResource("26_i2p7v"), ExtResource("27_l33sn"), ExtResource("28_kmshr"), ExtResource("29_pylxc"), ExtResource("30_6tsjb"), ExtResource("31_50kjd"), ExtResource("32_sqafk"), ExtResource("33_cb2co"), ExtResource("34_8mmxo"), ExtResource("35_1gyjq"), ExtResource("32_sqafk"), ExtResource("36_j2pqy"), null, null, null])
+
+[node name="SelectionPanel" parent="GameUI" instance=ExtResource("38_4xlcj")]
+
+[node name="BGPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("38_pdycw")
+volume_db = -30.0
+autoplay = true
+
+[connection signal="on_wave_completed" from="Spawner" to="." method="_on_spawner_on_wave_completed"]
+[connection signal="timeout" from="Spawner/SpawnTimer" to="Spawner" method="_on_spawn_timer_timeout"]
+[connection signal="timeout" from="Spawner/WaveTimer" to="Spawner" method="_on_wave_timer_timeout"]
+[connection signal="on_shop_next_wave" from="GameUI/ShopPanel" to="." method="_on_shop_panel_on_shop_next_wave"]
+[connection signal="on_selection_completed" from="GameUI/SelectionPanel" to="." method="_on_selection_panel_on_selection_completed"]

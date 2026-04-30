@@ -1,0 +1,13 @@
+[
+	{"title": "test2a",
+		"reqs": [{"count_cry": ["==", 1]}]}, 
+	{"type": "text",
+		"speaker": "pc",
+		"music": "colorless",
+		"background": "bg_shop",
+		"text": "*whimper*",
+		"actors": [{"mc": {"pos": "right", "dir": "right", "emote": "neutral"}},
+					{"pc": {"pos": "left", "dir": "right", "emote": "neutral"}}]},
+	{"type": "next",
+		"branches": []}
+]

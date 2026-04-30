@@ -1,0 +1,35 @@
+[
+    {
+        "$type": "Event",
+        "Prefix": "Technology",
+        "Id": 0,
+        "Title": "Technology Discovered!",
+        "Desc": "We have discovered a new technology!",
+        "Visible": true,
+        "Mtth": -1,
+        "ImmediateEffects": [
+            {
+                "Name": "TestEffect",
+                "Arg": {
+                    "amount": 100,
+                    "resource": "Wood"
+                },
+                "Tooltip": "",
+                "Visible": true
+            }
+        ],
+        "Options": [
+            {
+                "Id": 0,
+                "Desc": "Good.",
+                "Potential": {
+                    "Conditions": []
+                },
+                "Triggers": {
+                    "Conditions": []
+                },
+                "Effects": []
+            }
+        ]
+    }
+]

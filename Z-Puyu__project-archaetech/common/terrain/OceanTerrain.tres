@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="TerrainData" load_steps=2 format=3 uid="uid://dbtwq3h3rpn27"]
+
+[ext_resource type="Script" path="res://common/terrain/TerrainData.cs" id="1_jaxk6"]
+
+[resource]
+script = ExtResource("1_jaxk6")
+Type = 1
+Name = "Waters"
+TimeToTraverse = 1

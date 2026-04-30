@@ -1,0 +1,71 @@
+{
+	"custom": [
+		{
+			"id": "TEST_ENC_SINGLE",
+			"enemies": [
+				{
+					"type": "SKELETON",
+					"count": 1
+				}
+			]
+		},
+		{
+			"id": "TEST_ENC_MULTIPLE",
+			"enemies": [
+				{
+					"type": "RAT",
+					"count": 3
+				}
+			]
+		},
+		{
+			"id": "TEST_ENC_01",
+			"enemies": [
+				{
+					"type": "RAT",
+					"count": 6
+				},
+				{
+					"type": "SKELETON",
+					"count": 1
+				}
+			]
+		},
+		{
+			"id": "TUTORIAL_FIRST",
+			"enemies": [
+				{
+					"type": "RAT",
+					"count": 1
+				}
+			]
+		},
+		{
+			"id": "TUTORIAL_SECOND",
+			"enemies": [
+				{
+					"type": "RAT",
+					"count": 1
+				},
+				{
+					"type": "SKELETON",
+					"count": 1
+				}
+			]
+		},
+		{
+			"id": "TUTORIAL_MINIBOSS",
+			"enemies": [
+				{
+					"type": "SKELETON",
+					"count": 1,
+					"isMiniboss": true
+				},
+				{
+					"type": "RAT",
+					"count": 3
+				}
+			]
+		}
+	]
+}

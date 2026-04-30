@@ -1,0 +1,295 @@
+{
+	"specials": [
+		{
+			"id": "SPECIAL_PALADIN",
+			"name": "Protection",
+			"description": "Grants [color=#b4a7d6]Protection[/color] for 1 turn[color=#b4a7d6]\n\nProtection:[/color]Invulnerability to damage for 1 turn\n\n[color=#9fc5e8]Mana Cost:[/color] 3",
+			"conditions": ["ON_TAKE_HIT"],
+			"count": 4,
+			"soulCost": 0,
+			"executeCondition": "NONE",
+			"timeline": [
+				{
+					"type": "ADD_STATUS_EFFECT",
+					"params": {
+						"statusEffectId": "STATUS_EFFECT_PROTECTION",
+						"applyToSource": true
+					}
+				}
+			]
+		},
+		{
+			"id": "SPECIAL_BERSERKER",
+			"name": "Whirlwind",
+			"description": "Do a 360 spin attack with your current damage\n\n[color=#9fc5e8]Mana Cost:[/color] 3",
+			"conditions": ["ON_POST_HIT"],
+			"count": 4,
+			"soulCost": 0,
+			"executeCondition": "NONE",
+			"timeline": [
+				{
+					"type": "FIND_TARGETS",
+					"params": {
+						"range": 1,
+						"maxTargets": 4
+					}
+				},
+				{
+					"type": "DO_DAMAGE_TO_TARGETS",
+					"params": {
+						"useCharacterDamage": true
+					}
+				}
+			]
+		},
+		{
+			"id": "SPECIAL_ASSASSIN",
+			"name": "Stealth",
+			"description": "Grants [color=#b4a7d6]Stealth[/color] for 3 turns[color=#b4a7d6]\n\nStealth:[/color] Invisible to enemies\n\n[color=#9fc5e8]Mana Cost:[/color] 2",
+			"conditions": ["ON_KILL"],
+			"count": 3,
+			"soulCost": 0,
+			"executeCondition": "NONE",
+			"timeline": [
+				{
+					"type": "ADD_STATUS_EFFECT",
+					"params": {
+						"statusEffectId": "STATUS_EFFECT_STEALTH",
+						"applyToSource": true
+					}
+				}
+			]
+		},
+		{
+			"id": "SPECIAL_BLINK_STRIKE",
+			"name": "Blink Strike",
+			"description": "Teleport behind a target and strike them with attack damage\n\n[color=#9fc5e8]Mana Cost:[/color] 2",
+			"conditions": ["ON_POST_HIT"],
+			"count": 3,
+			"soulCost": 0,
+			"executeCondition": "NONE",
+			"timeline": [
+				{
+					"type": "FIND_TARGETS",
+					"params": {
+						"range": 1,
+						"maxTargets": 1
+					}
+				},
+				{
+					"type": "TELEPORT_TO_TARGET",
+					"params": {
+						"displacement": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "SPECIAL_SWAP",
+			"name": "Nether Swap",
+			"description": "Swap positions with a target\n\n[color=#9fc5e8]Mana Cost:[/color] 2",
+			"conditions": ["ON_POST_HIT"],
+			"count": 2,
+			"soulCost": 0,
+			"executeCondition": "NONE",
+			"timeline": [
+				{
+					"type": "FIND_TARGETS",
+					"params": {
+						"range": 1,
+						"maxTargets": 1
+					}
+				},
+				{
+					"type": "SWAP_WITH_TARGET",
+					"params": {
+						
+					}
+				}
+			]
+		},
+		{
+			"id": "SPECIAL_LIFE_DRAIN",
+			"name": "Life Drain",
+			"description": "Drain +2 life from each enemy around you\n\n[color=#9fc5e8]Mana Cost:[/color] 4",
+			"conditions": ["ON_TAKE_HIT"],
+			"count": 4,
+			"soulCost": 0,
+			"executeCondition": "NONE",
+			"timeline": [
+				{
+					"type": "FIND_TARGETS",
+					"params": {
+						"range": 1,
+						"maxTargets": 4
+					}
+				},
+				{
+					"type": "LIFEDRAIN",
+					"params": {
+						"flatAmount": 2
+					}
+				},
+				{
+					"type": "PLAY_AUDIO",
+					"params": {
+						"audioId": "STATUS_EFFECT_BARRIER"
+					}
+				}
+			]
+		},
+		{
+			"id": "SPECIAL_LIGHTNING_BOLT",
+			"name": "Lightning Bolt",
+			"description": "A giant bolt of lightning finds a random target near the player and strikes it for 8 damage\n\n[color=#9fc5e8]Mana Cost:[/color] 4",
+			"conditions": ["ON_TAKE_HIT"],
+			"count": 4,
+			"soulCost": 0,
+			"executeCondition": "NONE",
+			"timeline": [
+				{
+					"type": "FIND_TARGETS",
+					"params": {
+						"range": 1,
+						"maxTargets": 1
+					}
+				},
+				{
+					"type": "DO_DAMAGE_TO_TARGETS",
+					"params": {
+						"damage": 8
+					}
+				},
+				{
+					"type": "PLAY_AUDIO",
+					"params": {
+						"audioId": "PLAYER_ATTACK"
+					}
+				}
+			]
+		},
+		{
+			"id": "SPECIAL_AOE_STUN",
+			"name": "Ground Stomp",
+			"description": "Stun all enemies around you\n\n[color=#9fc5e8]Mana Cost:[/color] 4",
+			"conditions": ["ON_TAKE_HIT"],
+			"count": 4,
+			"soulCost": 0,
+			"executeCondition": "NONE",
+			"timeline": [
+				{
+					"type": "FIND_TARGETS",
+					"params": {
+						"range": 1,
+						"maxTargets": 4
+					}
+				},
+				{
+					"type": "ADD_STATUS_EFFECT",
+					"params": {
+						"statusEffectId": "STATUS_EFFECT_STUN",
+						"applyToTargets": true
+					}
+				},
+				{
+					"type": "PLAY_AUDIO",
+					"params": {
+						"audioId": "PLAYER_ATTACK"
+					}
+				}
+			]
+		},
+		{
+			"id": "SPECIAL_FORCE_PUSH",
+			"name": "Force Push",
+			"description": "Pushes all enemies surrounding you away by upto 2 units\n\n[color=#9fc5e8]Mana Cost:[/color] 3",
+			"conditions": ["ON_TAKE_HIT"],
+			"count": 3,
+			"soulCost": 0,
+			"executeCondition": "NONE",
+			"timeline": [
+				{
+					"type": "FIND_TARGETS",
+					"params": {
+						"range": 1,
+						"maxTargets": 4
+					}
+				},
+				{
+					"type": "PUSH",
+					"params": {
+						"amount": 2,
+						"awayFromSource": true
+					}
+				},
+				{
+					"type": "PLAY_AUDIO",
+					"params": {
+						"audioId": "PLAYER_ATTACK"
+					}
+				}
+			]
+		},
+		{
+			"id": "RAT_KING_SPECIAL",
+			"name": "Summon Rats",
+			"description": "Spawn 2 Rats",
+			"useCustomConditions": true,
+			"conditions": ["ON_END_TURN"],
+			"count": 3,
+			"executeCondition": "NONE",
+			"removeAfterExecute": true,
+			"timeline": [
+				{
+					"type": "SPAWN_CHARACTER",
+					"params": {
+						"characterId": "RAT",
+						"count": 2
+					}
+				}
+			]
+		},
+		{
+			"id": "GHOST_SPECIAL",
+			"name": "Stealth",
+			"description": "Grants the ghost stealth the first time it moves",
+			"useCustomConditions": true,
+			"executeCondition": "NO_NEARBY_ENEMY",
+			"removeAfterExecute": true,
+			"timeline": [
+				{
+					"type": "ADD_STATUS_EFFECT",
+					"params": {
+						"statusEffectId": "STATUS_EFFECT_STEALTH_GHOST",
+						"applyToSource": true
+					}
+				}
+			]
+		},
+		{
+			"id": "SERPENT_SPECIAL",
+			"name": "Petrify",
+			"description": "Stuns the target",
+			"useCustomConditions": true,
+			"conditions": ["ON_TAKE_HIT"],
+			"count": 2,
+			"executeCondition": "NONE",
+			"timeline": [
+				{
+					"type": "FIND_TARGETS",
+					"params": {
+						"range": 1,
+						"maxTargets": 4
+					}
+				},
+				{
+					"type": "ADD_STATUS_EFFECT",
+					"params": {
+						"statusEffectId": "STATUS_EFFECT_STUN_FROM_ENEMY",
+						"applyToTargets": true
+					}
+				}
+			]
+		}
+	]
+}

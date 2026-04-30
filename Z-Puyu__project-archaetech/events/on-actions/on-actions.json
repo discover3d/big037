@@ -1,0 +1,40 @@
+{
+    "OnDailyPulse": {
+        "Global": "NewDayEvent",
+        "EventId": []
+    },
+    "OnWeeklyPulse": {
+        "Global": "NewWeekEvent",
+        "EventId": []
+    },
+    "OnFortnightlyPulse": {
+        "Global": "NewFortnightEvent",
+        "EventId": []
+    },
+    "OnMonthlyPulse": {
+        "Global": "NewMonthEvent",
+        "EventId": []
+    },
+    "OnBiMonthlyPulse": {
+        "Global": "NewBiMonthEvent",
+        "EventId": []
+    },
+    "OnQuarterlyPulse": {
+        "Global": "NewQuarterEvent",
+        "EventId": []
+    },
+    "OnHalfYearPulse": {
+        "Global": "NewHalfYearEvent",
+        "EventId": []
+    },
+    "OnYearlyPulse": {
+        "Global": "NewYearEvent",
+        "EventId": []
+    },
+    "OnUnlockTechnology": {
+        "Global": "TechUnlockedEvent",
+        "EventId": [
+            "Technology.0"
+        ]
+    }
+}

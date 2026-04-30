@@ -1,0 +1,53 @@
+[gd_scene load_steps=4 format=3 uid="uid://dql6n32tqb566"]
+
+[ext_resource type="Script" path="res://interface/core/InfoPanel.gd" id="1_f864c"]
+[ext_resource type="Texture2D" path="res://gfx/interface/overlays/panel_01.jpg" id="2_1vrl0"]
+[ext_resource type="PackedScene" uid="uid://bhom6ocb2rr58" path="res://interface/buildings/CellInfo.tscn" id="4_36bes"]
+
+[node name="InfoPanel" type="VBoxContainer"]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -377.0
+offset_top = -527.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("1_f864c")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+
+[node name="UnitList" type="VBoxContainer" parent="ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextureRect" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+texture = ExtResource("2_1vrl0")
+
+[node name="CellInfoFrame" type="MarginContainer" parent="TextureRect"]
+clip_contents = true
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = 45.0
+offset_right = 1.0
+offset_bottom = 45.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+
+[node name="FlowContainer" type="HFlowContainer" parent="TextureRect/CellInfoFrame"]
+layout_mode = 2
+size_flags_vertical = 10
+
+[node name="CellInfo" parent="TextureRect/CellInfoFrame" instance=ExtResource("4_36bes")]
+visible = false
+layout_mode = 2

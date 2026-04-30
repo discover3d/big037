@@ -1,0 +1,52 @@
+{
+	"levels": [
+		{
+			"id": "LEVEL_TEST",
+			"name": "Test Level",
+			"description": "This is a debug level",
+			"dungeonPath": "resource/data/dungeons/testDungeon.json",
+			"heroList": ["HERO_TEST"]
+		},
+		{
+			"id": "LEVEL_TUTORIAL",
+			"name": "Tutorial",
+			"description": "This is a tutorial level",
+			"dungeonPath": "resource/data/dungeons/tutorialDungeon.json",
+			"dungeonModifiers": ["DUNGEON_MOD_TUTORIAL"],
+			"heroList": ["HERO_TUTORIAL"]
+		},
+		{
+			"id": "LEVEL_01",
+			"name": "Level 1",
+			"description": "Let the journey begin",
+			"dungeonPath": "resource/data/dungeons/easyDungeon.json",
+			"dungeonModifiers": ["DUNGEON_MOD_EASY"]
+		},
+		{
+			"id": "LEVEL_02",
+			"name": "Level 2",
+			"description": "Apprentice",
+			"dungeonPath": "resource/data/dungeons/balancedDungeon.json"
+		},
+		{
+			"id": "LEVEL_03",
+			"name": "Level 3",
+			"description": "Intermediate",
+			"dungeonPath": "resource/data/dungeons/hardDungeon.json",
+			"dungeonModifiers": ["DUNGEON_MOD_HARD_ATTACK"]
+		},
+		{
+			"id": "LEVEL_04",
+			"name": "Level 4",
+			"description": "Advanced",
+			"dungeonPath": "resource/data/dungeons/hardDungeon.json",
+			"dungeonModifiers": ["DUNGEON_MOD_HARD_ATTACK", "DUNGEON_MOD_HARD_HEALTH"]
+		},
+		{
+			"id": "LEVEL_BOSS",
+			"name": "Boss",
+			"description": "This is a boss level",
+			"dungeonPath": "resource/data/dungeons/bossDungeon.json"
+		}
+	]
+}

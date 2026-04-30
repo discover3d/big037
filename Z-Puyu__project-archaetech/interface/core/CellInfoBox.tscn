@@ -1,0 +1,91 @@
+[gd_scene load_steps=9 format=3 uid="uid://dioeel12ra46b"]
+
+[ext_resource type="Texture2D" uid="uid://hxymt62g4ltx" path="res://gfx/interface/overlays/panel_01.png" id="1_m1tns"]
+[ext_resource type="Texture2D" uid="uid://b1kmg673rwmtr" path="res://gfx/interface/overlays/trapezium_frame.png" id="2_cryai"]
+[ext_resource type="Script" path="res://interface/core/CellInfoBox.cs" id="2_o67nu"]
+[ext_resource type="Texture2D" uid="uid://dqydq2fph38uw" path="res://gfx/interface/masks/trapezium_mask.png" id="3_pmaw8"]
+[ext_resource type="Texture2D" uid="uid://bohxmdskrlons" path="res://gfx/interface/overlays/TestPic.jpg" id="4_7njim"]
+[ext_resource type="Texture2D" uid="uid://txh3536xloiu" path="res://pollution_and_skull.png" id="6_naolp"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0ugbs"]
+texture = ExtResource("1_m1tns")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_oi6eb"]
+texture = ExtResource("2_cryai")
+
+[node name="CellInfoBox" type="PanelContainer"]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -300.0
+offset_top = -200.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxTexture_0ugbs")
+script = ExtResource("2_o67nu")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 25
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+clip_children = 1
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="TerrainPictureFrame" type="PanelContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_oi6eb")
+
+[node name="Mask" type="TextureRect" parent="MarginContainer/VBoxContainer/TerrainPictureFrame"]
+clip_children = 2
+layout_mode = 2
+texture = ExtResource("3_pmaw8")
+
+[node name="TerrainPicture" type="TextureRect" parent="MarginContainer/VBoxContainer/TerrainPictureFrame/Mask"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("4_7njim")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 15
+
+[node name="TerrainTraits" type="VBoxContainer" parent="MarginContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+
+[node name="TerrainNameLabel" type="Label" parent="MarginContainer/VBoxContainer/MarginContainer/TerrainTraits"]
+layout_mode = 2
+text = "Terrain Name: Effect"
+
+[node name="PollutionLabel" type="HFlowContainer" parent="MarginContainer/VBoxContainer/MarginContainer/TerrainTraits"]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="MarginContainer/VBoxContainer/MarginContainer/TerrainTraits/PollutionLabel"]
+layout_mode = 2
+texture = ExtResource("6_naolp")
+expand_mode = 2
+
+[node name="Value" type="Label" parent="MarginContainer/VBoxContainer/MarginContainer/TerrainTraits/PollutionLabel"]
+layout_mode = 2
+text = ": 0%"
+
+[node name="TraitsLabel" type="HFlowContainer" parent="MarginContainer/VBoxContainer/MarginContainer/TerrainTraits"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/MarginContainer/TerrainTraits/TraitsLabel"]
+layout_mode = 2
+text = "Traits: "
+
+[node name="ControlStatusLabel" type="HFlowContainer" parent="MarginContainer/VBoxContainer/MarginContainer/TerrainTraits"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/MarginContainer/TerrainTraits/ControlStatusLabel"]
+layout_mode = 2
+text = "Uninhabited"

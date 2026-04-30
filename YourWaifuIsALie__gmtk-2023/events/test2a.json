@@ -1,0 +1,12 @@
+[
+	{"title": "test2b",
+		"reqs": [{"count_cry": [">=", 2]}]}, 
+	{"type": "text",
+		"speaker": "pc",
+		"music": "depressed",
+		"background": "bg_shop",
+		"text": "[b]BWAAAAAAAAAAH~![/b]",
+		"actors": [{"pc": {"pos": "left", "dir": "right", "emote": "neutral"}}]},
+	{"type": "next",
+		"branches": []}
+]

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c7x1r870f8gmy"]
+
+[ext_resource type="Script" path="res://globals/number_utils.gd" id="1_7mpdy"]
+
+[node name="Settings" type="Node" groups=["Persist"]]
+script = ExtResource("1_7mpdy")

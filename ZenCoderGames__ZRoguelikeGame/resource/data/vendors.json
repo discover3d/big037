@@ -1,0 +1,131 @@
+{
+	"vendors": [
+		{
+			"id": "SOUL_VENDOR",
+			"name": "Soul Collector",
+			"description": "Exchange souls for power",
+			"path": "entity/characters/VendorCharacter.tscn",
+			"tintColor": "#df99ad",
+			"numItemsShown": 3,
+			"oneTimePurchaseOnly": false,
+			"onlyUniquePurchases": false,
+			"abilities": [
+				"ABILITY_DAMAGE_UPGRADE",
+				"ABILITY_HEALTH_UPGRADE",
+				"ABILITY_RISKY_UPGRADE"
+			]
+		},
+		{
+			"id": "MYSTIC_VENDOR",
+			"name": "Mystic",
+			"description": "Choose a Special",
+			"path": "entity/characters/VendorCharacter.tscn",
+			"tintColor": "#d5a6bd",
+			"numItemsShown": 2,
+			"oneTimePurchaseOnly": true,
+			"onlyUniquePurchases": true,
+			"specials": [
+				"SPECIAL_PALADIN",
+				"SPECIAL_BERSERKER",
+				"SPECIAL_ASSASSIN",
+				"SPECIAL_BLINK_STRIKE",
+				"SPECIAL_SWAP",
+				"SPECIAL_LIFE_DRAIN",
+				"SPECIAL_LIGHTNING_BOLT",
+				"SPECIAL_AOE_STUN",
+				"SPECIAL_FORCE_PUSH"
+			]
+		},
+		{
+			"id": "SHAMAN_VENDOR",
+			"name": "Shaman",
+			"description": "Choose a Passive",
+			"path": "entity/characters/VendorCharacter.tscn",
+			"tintColor": "#64f2a4",
+			"numItemsShown": 2,
+			"oneTimePurchaseOnly": true,
+			"onlyUniquePurchases": true,
+			"passives": [
+				"PASSIVE_PALADIN",
+				"PASSIVE_BERSERKER",
+				"PASSIVE_ASSASSIN",
+				"PASSIVE_LIFESTEAL_ON_KILL",
+				"PASSIVE_STUN_CRITICAL",
+				"PASSIVE_BARRIER_ON_3RD_KILL"
+			]
+		},
+		{
+			"id": "ARCHIVIST_VENDOR",
+			"name": "Archivist",
+			"description": "Choose an Upgrade",
+			"path": "entity/characters/VendorCharacter.tscn",
+			"tintColor": "#254892",
+			"numItemsShown": 2,
+			"oneTimePurchaseOnly": true,
+			"onlyUniquePurchases": true,
+			"abilities": [
+				"ABILITY_EVASION_UPGRADE",
+				"ABILITY_SPECIAL_HEAL",
+				"ABILITY_PROTECTION_THORNS",
+				"ABILITY_PROTECTION_LONGER",
+				"ABILITY_PROTECTION_HEAL",
+				"ABILITY_BERSERKER_RAGE",
+				"ABILITY_BERSERKER_HEAL",
+				"ABILITY_BERSERKER_STUN",
+				"ABILITY_STEALTH_LONGER",
+				"ABILITY_STEALTH_ATTACK_BOOST",
+				"ABILITY_STEALTH_REFRESH"
+			]
+		},
+		{
+			"id": "BLACKSMITH_VENDOR",
+			"name": "Blacksmith",
+			"description": "Offers various items to buy",
+			"path": "entity/characters/VendorCharacter.tscn",
+			"tintColor": "#7a5519",
+			"numItemsShown": 2,
+			"oneTimePurchaseOnly": true,
+			"onlyUniquePurchases": true,
+			"items": [
+				"ITEM_BASIC_SWORD",
+				"ITEM_HEAVY_SWORD",
+				"ITEM_WOODEN_PLATE",
+				"ITEM_SILVER_PLATE",
+				"ITEM_BLOOD_SWORD",
+				"ITEM_THORNMAIL",
+				"ITEM_MAGE_ROBE",
+				"ITEM_BATTLEMAGE_ROBE"
+			]
+		},
+		{
+			"id": "POTIONSMITH_VENDOR",
+			"name": "Apothecary",
+			"description": "Offers a variety of potions",
+			"path": "entity/characters/VendorCharacter.tscn",
+			"tintColor": "#b6d7a8",
+			"numItemsShown": 3,
+			"oneTimePurchaseOnly": true,
+			"onlyUniquePurchases": true,
+			"items": [
+				"ITEM_HEALTH_POTION_LARGE",
+				"ITEM_MANA_POTION_LARGE",
+				"ITEM_HEALTH_MANA_POTION"
+			]
+		},
+		{
+			"id": "RUNESMITH_VENDOR",
+			"name": "Runesmith",
+			"description": "Offers various runes to buy",
+			"path": "entity/characters/VendorCharacter.tscn",
+			"tintColor": "#1b9c56",
+			"numItemsShown": 2,
+			"oneTimePurchaseOnly": true,
+			"onlyUniquePurchases": true,
+			"runes": [
+				"RUNE_ASSASSIN",
+				"RUNE_GIANT",
+				"RUNE_MAGE"
+			]
+		}
+	]
+}

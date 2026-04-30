@@ -1,0 +1,17 @@
+Edit modifier.json to add new modifiers and edit existing ones. The following demonstrates the structure of one modifier script:
+
+{
+    "Scope": 0,
+    "Id": "test_modifier",
+    "Name": "Test Modifier",
+    "CustomTooltip": "This is a test modifier",
+    "ModifierValues": {
+        "Value": 1
+    }
+}
+
+"Scope" determines the scope in which the modifier takes effect and is encoded as follows: 0 - Global; 1 - Local; 2 - Cellular; 3 - Object.
+
+"Id" is the UNIQUE identifier of the modifier (so no duplicate is allowed) and "Name" is the actual name of the modifier displayed in the game. "CustomTooltip" allows you to define a custom description for the modifier's effect, which will override the default one.
+
+In "ModifierValues", you list down the names of the buffs/de-buffs associated with the modifier, each followed by the amount modified. Each buff/de-buff can be based on an absolute change or a percentage multiplier (e.g. "UnitSpeed": 1 means the unit gains one base speed while "UnitSpeedMult": 0.1 means the unit gains 10% more speed). The game statistics which are modifiable through modifiers are hard-coded. 

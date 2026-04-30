@@ -1,0 +1,18 @@
+# Godot-generated folders
+.import/
+.godot/
+.export/
+
+# Mono (if using C#)
+mono/
+
+# Temporary files
+*.tmp
+*.godot-import
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Optional: build output
+/build/

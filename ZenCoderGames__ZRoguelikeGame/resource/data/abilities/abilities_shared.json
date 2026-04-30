@@ -1,0 +1,101 @@
+{
+	"abilities": [
+		{
+			"id": "ABILITY_DAMAGE_UPGRADE",
+			"characterId": "",
+			"name": "Damage Boost",
+			"description": "+1 Base Attack",
+			"soulCost": 10,
+			"timeline": [
+				{
+					"type": "ADD_STAT_MODIFIER",
+					"params": {
+						"statModifiers": [
+							{
+								"type": "DAMAGE",
+								"absoluteValue": 1
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"id": "ABILITY_HEALTH_UPGRADE",
+			"characterId": "",
+			"name": "Health Boost",
+			"description": "+4 Max Health",
+			"soulCost": 10,
+			"timeline": [
+				{
+					"type": "ADD_STAT_MODIFIER",
+					"params": {
+						"statModifiers": [
+							{
+								"type": "HEALTH",
+								"absoluteValue": 4
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"id": "ABILITY_RISKY_UPGRADE",
+			"characterId": "",
+			"name": "Risky Endeavor",
+			"description": "+2 Base Attack, -4 Health",
+			"soulCost": 10,
+			"timeline": [
+				{
+					"type": "ADD_STAT_MODIFIER",
+					"params": {
+						"statModifiers": [
+							{
+								"type": "HEALTH",
+								"value": -4
+							},
+							{
+								"type": "DAMAGE",
+								"absoluteValue": 2
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"id": "ABILITY_EVASION_UPGRADE",
+			"characterId": "",
+			"name": "Evasion Upgrade",
+			"description": "Gain +25% Evasion",
+			"timeline": [
+				{
+					"type": "ADD_STAT_MODIFIER",
+					"params": {
+						"statModifiers": [
+							{
+								"type": "EVASION",
+								"value": 25
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"id": "ABILITY_SPECIAL_HEAL",
+			"characterId": "",
+			"name": "Healing Special",
+			"description": "Heal for 2 when using the special",
+			"timeline": [
+				{
+					"type": "ADD_PASSIVE",
+					"params": {
+						"passiveId": "PASSIVE_HEAL_ON_SPECIAL"
+					}
+				}
+			]
+		}
+	]
+}

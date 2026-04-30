@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="TerrainData" load_steps=2 format=3 uid="uid://v7nuyf0guo4j"]
+
+[ext_resource type="Script" path="res://common/terrain/TerrainData.cs" id="1_u1ubl"]
+
+[resource]
+script = ExtResource("1_u1ubl")
+Type = 4
+Name = "Hills"
+TimeToTraverse = 4
+Impassable = false
+Harmful = false
+DamagePerDay = 0.0
+ResourceProbability = 0.0
+DiscoverableResources = null

@@ -1,0 +1,45 @@
+[gd_scene load_steps=2 format=3 uid="uid://b5ds0addrlp8b"]
+
+[ext_resource type="Script" path="res://common/map/MainCamera.gd" id="1_f50kw"]
+
+[node name="MainCamera" type="Camera2D"]
+position = Vector2(311, 164)
+zoom = Vector2(5, 5)
+drag_left_margin = 0.75
+drag_top_margin = 0.75
+drag_right_margin = 0.75
+drag_bottom_margin = 0.75
+script = ExtResource("1_f50kw")
+
+[node name="DetectionLayer" type="CanvasLayer" parent="."]
+
+[node name="DetectionAreaTop" type="Control" parent="DetectionLayer"]
+layout_mode = 3
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = 311.0
+offset_top = 164.0
+offset_right = 336.0
+offset_bottom = 164.0
+grow_vertical = 2
+
+[node name="DetectionAreaBottom" type="Control" parent="DetectionLayer"]
+layout_mode = 3
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 25.0
+grow_vertical = 2
+
+[node name="DetectionAreaLeft" type="Control" parent="DetectionLayer"]
+layout_mode = 3
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 25.0
+grow_vertical = 2
+
+[node name="DetectionAreaRight" type="Control" parent="DetectionLayer"]
+layout_mode = 3
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 25.0
+grow_vertical = 2

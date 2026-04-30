@@ -1,0 +1,376 @@
+{
+	"characters": {
+		"heroes": [
+			{
+				"id": "HERO_TEST",
+				"displayName": "You",
+				"description": "Champion",
+				"path": "entity/characters/PlayerCharacter.tscn",
+				"spritePath": "entity/characters/textures/Player_Base.png",
+				"portraitPath": "resource/portraits/Paladin.png",
+				"isGeneric": true,
+				"isInCharacterSelect": false,
+				"stats": [
+					{
+						"type": "HEALTH",
+						"value": 1
+					},
+					{
+						"type": "DAMAGE",
+						"value": 2
+					},
+					{
+						"type": "ENERGY",
+						"maxValue": 4
+					}
+				]
+			},
+			{
+				"id": "HERO_TUTORIAL",
+				"displayName": "You",
+				"description": "Champion",
+				"path": "entity/characters/PlayerCharacter.tscn",
+				"spritePath": "entity/characters/textures/Player_Base.png",
+				"portraitPath": "resource/portraits/Paladin.png",
+				"isGeneric": true,
+				"isInCharacterSelect": false,
+				"stats": [
+					{
+						"type": "HEALTH",
+						"value": 30
+					},
+					{
+						"type": "DAMAGE",
+						"value": 2
+					},
+					{
+						"type": "ENERGY",
+						"maxValue": 4
+					}
+				]
+			},
+			{
+				"id": "PALADIN",
+				"displayName": "You",
+				"description": "Paladin",
+				"path": "entity/characters/PlayerCharacter.tscn",
+				"spritePath": "entity/characters/textures/Player_Base.png",
+				"portraitPath": "resource/portraits/Paladin.png",
+				"isGeneric": false,
+				"isInCharacterSelect": true,
+				"unlockCost": 100,
+				"stats": [
+					{
+						"type": "HEALTH",
+						"value": 16
+					},
+					{
+						"type": "DAMAGE",
+						"value": 2
+					},
+					{
+						"type": "ENERGY",
+						"maxValue": 4
+					}
+				],
+				"specialId": "SPECIAL_PALADIN",
+				"passiveId": "PASSIVE_PALADIN"
+			},
+			{
+				"id": "BERSERKER",
+				"displayName": "You",
+				"description": "Berserker",
+				"path": "entity/characters/PlayerCharacter.tscn",
+				"spritePath": "entity/characters/textures/Player_Base.png",
+				"portraitPath": "resource/portraits/Berserker.png",
+				"isGeneric": false,
+				"isInCharacterSelect": true,
+				"unlockCost": 100,
+				"stats": [
+					{
+						"type": "HEALTH",
+						"value": 12
+					},
+					{
+						"type": "DAMAGE",
+						"value": 3
+					},
+					{
+						"type": "ENERGY",
+						"maxValue": 4
+					}
+				],
+				"specialId": "SPECIAL_BERSERKER",
+				"passiveId": "PASSIVE_BERSERKER"
+			},
+			{
+				"id": "ASSASSIN",
+				"displayName": "You",
+				"description": "Assassin",
+				"path": "entity/characters/PlayerCharacter.tscn",
+				"spritePath": "entity/characters/textures/Player_Base.png",
+				"portraitPath": "resource/portraits/Assassin.png",
+				"isGeneric": false,
+				"isInCharacterSelect": true,
+				"unlockCost": 100,
+				"stats": [
+					{
+						"type": "HEALTH",
+						"value": 6
+					},
+					{
+						"type": "DAMAGE",
+						"value": 5
+					},
+					{
+						"type": "ENERGY",
+						"maxValue": 3
+					}
+				],
+				"specialId": "SPECIAL_ASSASSIN",
+				"passiveId": "PASSIVE_ASSASSIN"
+			},
+			{
+				"id": "GENERIC_HERO",
+				"displayName": "You",
+				"description": "Classless",
+				"path": "entity/characters/PlayerCharacter.tscn",
+				"spritePath": "entity/characters/textures/Player_Base.png",
+				"portraitPath": "resource/portraits/Random.png",
+				"isGeneric": true,
+				"isInCharacterSelect": true,
+				"unlockCost": 100,
+				"stats": [
+					{
+						"type": "HEALTH",
+						"value": 20
+					},
+					{
+						"type": "DAMAGE",
+						"value": 2
+					},
+					{
+						"type": "ENERGY",
+						"maxValue": 3
+					}
+				]
+			}
+		],
+		"enemies": [
+			{
+				"#disable": true,
+				"id": "RAT",
+				"displayName": "Rat",
+				"description": "No special properties",
+				"path": "entity/characters/EnemyCharacter.tscn",
+				"spritePath": "entity/characters/textures/Rat_01.png",
+				"difficulty": 1,
+				"cost": 2,
+				"xp": 1,
+				"stats": [
+					{
+						"type": "HEALTH",
+						"value": 3,
+						"levelScaling": 1
+					},
+					{
+						"type": "DAMAGE",
+						"value": 1,
+						"levelScaling": 1
+					}
+				]
+			},
+			{
+				"#disable": true,
+				"id": "RAT_KING",
+				"displayName": "Rat King",
+				"description": "Active: Summons 2 rats to fight with it",
+				"path": "entity/characters/EnemyCharacter.tscn",
+				"spritePath": "entity/characters/textures/RatKing.png",
+				"difficulty": 2,
+				"cost": 6,
+				"xp": 4,
+				"stats": [
+					{
+						"type": "HEALTH",
+						"value": 6,
+						"levelScaling": 2
+					},
+					{
+						"type": "DAMAGE",
+						"value": 2,
+						"levelScaling": 1
+					}
+				],
+				"specialId": "RAT_KING_SPECIAL"
+			},
+			{
+				"id": "SKELETON",
+				"displayName": "Skeleton",
+				"description": "Passive: Reincarnation (Revives once after death with full health)",
+				"path": "entity/characters/EnemyCharacter.tscn",
+				"spritePath": "entity/characters/textures/Skeleton_01.png",
+				"difficulty": 1,
+				"cost": 2,
+				"xp": 1,
+				"stats": [
+					{
+						"type": "HEALTH",
+						"value": 3,
+						"levelScaling": 1
+					},
+					{
+						"type": "DAMAGE",
+						"value": 2,
+						"levelScaling": 1
+					}
+				],
+				"passiveId": "PASSIVE_REINCARNATION_AFTER_1"
+			},
+			{
+				"#disable": true,
+				"id": "GHOST",
+				"displayName": "Ghost",
+				"description": "Passive: Stealth (Goes invisible)",
+				"path": "entity/characters/EnemyCharacter.tscn",
+				"spritePath": "entity/characters/textures/Ghost_01.png",
+				"difficulty": 1,
+				"cost": 5,
+				"xp": 2,
+				"stats": [
+					{
+						"type": "HEALTH",
+						"value": 4,
+						"levelScaling": 2
+					},
+					{
+						"type": "DAMAGE",
+						"value": 2,
+						"levelScaling": 1
+					}
+				],
+				"specialId": "GHOST_SPECIAL"
+			},
+			{
+				"#disable": true,
+				"id": "GIANT",
+				"displayName": "Giant",
+				"description": "Passive: Regeneration (Heal for 1 every turn)",
+				"path": "entity/characters/EnemyCharacter.tscn",
+				"spritePath": "entity/characters/textures/Giant_01.png",
+				"difficulty": 2,
+				"cost": 10,
+				"xp": 5,
+				"stats": [
+					{
+						"type": "HEALTH",
+						"value": 10,
+						"levelScaling": 5
+					},
+					{
+						"type": "DAMAGE",
+						"value": 3,
+						"levelScaling": 1
+					}
+				],
+				"passiveId": "PASSIVE_REGENERATION"
+			},
+			{
+				"#disable": true,
+				"id": "SERPENT",
+				"displayName": "Serpent",
+				"description": "Active: Petrify (Stuns all enemies around it for 1 turn)",
+				"path": "entity/characters/EnemyCharacter.tscn",
+				"spritePath": "entity/characters/textures/Serpent_01.png",
+				"difficulty": 2,
+				"cost": 5,
+				"xp": 5,
+				"stats": [
+					{
+						"type": "HEALTH",
+						"value": 6,
+						"levelScaling": 2
+					},
+					{
+						"type": "DAMAGE",
+						"value": 4,
+						"levelScaling": 2
+					}
+				],
+				"specialId": "SERPENT_SPECIAL"
+			},
+			{
+				"#disable": true,
+				"id": "AUTOMATON",
+				"displayName": "Automaton",
+				"description": "Active: Repair (Restores 50% health)",
+				"path": "entity/characters/EnemyCharacter.tscn",
+				"spritePath": "entity/characters/textures/Automaton_01.png",
+				"difficulty": 3,
+				"cost": 7,
+				"xp": 10,
+				"stats": [
+					{
+						"type": "HEALTH",
+						"value": 12,
+						"levelScaling": 4
+					},
+					{
+						"type": "DAMAGE",
+						"value": 4,
+						"levelScaling": 2
+					}
+				],
+				"special": {
+					"id": "AUTOMATON_SPECIAL",
+					"description": "Heal",
+					"conditions": ["ON_TAKE_HIT"],
+					"count": 4,
+					"executeCondition": "NONE",
+					"timeline": [
+						{
+							"type": "ADD_STAT_MODIFIER",
+							"params": {
+								"statModifiers": [
+									{
+										"type": "HEALTH",
+										"value": 10
+									}
+								]
+							}
+						},
+						{
+							"type": "SHOW_CHARACTER_UI_TEXT",
+							"params": {
+								"text": "Repair"
+							}
+						}
+					]
+				}
+			},
+			{
+				"#disable": true,
+				"id": "DRAGON",
+				"displayName": "Dragon",
+				"description": "",
+				"path": "entity/characters/EnemyCharacter.tscn",
+				"spritePath": "entity/characters/textures/Dragon_01.png",
+				"difficulty": 4,
+				"cost": 10,
+				"xp": 20,
+				"stats": [
+					{
+						"type": "HEALTH",
+						"value": 30,
+						"levelScaling": 15
+					},
+					{
+						"type": "DAMAGE",
+						"value": 5,
+						"levelScaling": 5
+					}
+				]
+			}
+		]
+	}
+}
